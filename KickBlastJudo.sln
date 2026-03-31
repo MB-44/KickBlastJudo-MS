@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KickBlastJudo", "KickBlastJudo.csproj", "{51CA2131-AAED-22FC-6FF1-9F8C56A8E737}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{51CA2131-AAED-22FC-6FF1-9F8C56A8E737}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51CA2131-AAED-22FC-6FF1-9F8C56A8E737}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51CA2131-AAED-22FC-6FF1-9F8C56A8E737}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51CA2131-AAED-22FC-6FF1-9F8C56A8E737}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1C6A4899-1BC2-4ADB-97BF-291E63D9C7B5}
+	EndGlobalSection
+EndGlobal
